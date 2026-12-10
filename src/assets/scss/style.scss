@@ -33,7 +33,6 @@
 html {
   color: #fff;
   -webkit-tap-highlight-color: transparent;
-  -webkit-text-size-adjust: 100%;
   -webkit-user-select: none;
   user-select: none;
   scrollbar-color: rgba(150, 150, 150, .4) transparent;
@@ -44,15 +43,6 @@ html {
 * {
   margin: 0;
   box-sizing: border-box;
-}
-
-\::-webkit-scrollbar-thumb {
-  background: rgba(150, 150, 150, .4);
-}
-
-\::-webkit-scrollbar {
-  width: 4px;
-  height: 4px;
 }
 
 ::selection {
